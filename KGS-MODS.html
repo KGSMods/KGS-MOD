@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KGS MOD - Official Website</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+ background:#0b0814;
+ color:white;
+ font-family:Arial,sans-serif;
+ min-height:100vh;
+}
+
+header{
+ padding:20px 4%;
+ background:#0b0814;
+ border-bottom:1px solid #211a32;
+}
+
+.top{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+}
+
+.logo{
+ font-size:25px;
+ font-weight:900;
+ letter-spacing:2px;
+}
+
+.logo span{color:#a76aff}
+
+.explore{
+ background:#00ed91;
+ color:#07140e;
+ padding:13px 23px;
+ border-radius:8px;
+ text-decoration:none;
+ font-weight:bold;
+}
+
+nav{
+ display:flex;
+ gap:25px;
+ margin-top:30px;
+ overflow-x:auto;
+}
+
+nav a{
+ color:#aaa3b8;
+ text-decoration:none;
+ font-size:14px;
+ white-space:nowrap;
+}
+
+nav a:first-child{color:#00f5a0}
+
+/* SEARCH BAR */
+
+.search-area{
+ padding:22px 5%;
+ display:flex;
+ justify-content:center;
+}
+
+.search-box{
+ width:100%;
+ max-width:600px;
+ display:flex;
+ align-items:center;
+ background:#171225;
+ border:1px solid #49305e;
+ border-radius:12px;
+ padding:6px;
+}
+
+.search-box input{
+ flex:1;
+ min-width:0;
+ background:transparent;
+ border:none;
+ outline:none;
+ color:white;
+ padding:13px;
+ font-size:15px;
+}
+
+.search-box input::placeholder{color:#888}
+
+.search-box button{
+ background:#00ed91;
+ border:0;
+ border-radius:8px;
+ padding:13px 17px;
+ font-weight:bold;
+}
+
+/* HERO */
+
+.hero{
+ min-height:75vh;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ padding:35px 20px;
+ background:radial-gradient(ellipse at center,#211335,#100c1c 55%,#0b0814);
+}
+
+.hero h2{
+ color:#00f5a0;
+ font-size:22px;
+ margin-bottom:25px;
+}
+
+.hero h1{
+ font-size:clamp(35px,7vw,65px);
+ margin-bottom:20px;
+ letter-spacing:2px;
+}
+
+.hero h1 span{
+ color:#00f5a0;
+ text-shadow:0 0 25px #00f5a060;
+}
+
+.hero p{
+ color:#a69db6;
+ line-height:1.8;
+}
+
+.buttons{
+ display:flex;
+ gap:18px;
+ margin-top:38px;
+ flex-wrap:wrap;
+ justify-content:center;
+}
+
+.download{
+ background:#00ed91;
+ color:#07140e;
+ padding:17px 25px;
+ border-radius:10px;
+ text-decoration:none;
+ font-weight:bold;
+}
+
+.community{
+ background:#5964ed;
+ color:white;
+ padding:17px 25px;
+ border-radius:10px;
+ text-decoration:none;
+ font-weight:bold;
+}
+
+.stats{
+ display:flex;
+ justify-content:center;
+ gap:35px;
+ flex-wrap:wrap;
+ margin-top:55px;
+ padding:25px 35px;
+ background:#171225;
+ border:1px solid #29203d;
+ border-radius:14px;
+}
+
+.stat strong{
+ display:block;
+ color:#00f5a0;
+ font-size:25px;
+ margin-bottom:7px;
+}
+
+.stat small{
+ color:#827b91;
+ letter-spacing:2px;
+}
+
+.scroll{
+ margin-top:45px;
+ color:#777083;
+ letter-spacing:3px;
+ font-size:12px;
+}
+
+.scroll span{
+ display:block;
+ color:#00f5a0;
+ font-size:24px;
+ margin-top:10px;
+}
+
+footer{
+ text-align:center;
+ padding:25px;
+ color:#777083;
+}
+
+@media(max-width:500px){
+ nav{gap:22px}
+ .stats{gap:25px;padding:22px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="top">
+  <div class="logo">KGS <span>MOD</span></div>
+  <a class="explore" href="#home">Explore</a>
+ </div>
+
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#features">Features</a>
+  <a href="#versions">Versions</a>
+  <a href="#mods">Mods</a>
+  <a href="#support">Support</a>
+ </nav>
+</header>
+
+<!-- SEARCH BAR -->
+<div class="search-area">
+ <div class="search-box">
+  <input type="search" id="searchInput"
+  placeholder="Search games, mods and more...">
+  <button onclick="searchMods()">⌕</button>
+ </div>
+</div>
+
+<main class="hero" id="home">
+ <h2>WELCOME TO KGS MOD</h2>
+
+ <h1>YOUR GAMING WORLD<br>
+ <span>STARTS HERE.</span></h1>
+
+ <p>
+ Discover something new. Explore the world of mods.<br>
+ The official KGS Mod experience is coming soon.
+ </p>
+
+ <div class="buttons">
+  <a class="download" href="#mods">↓ Coming Soon</a>
+  <a class="community" href="#support">💬 Community</a>
+ </div>
+
+ <div class="stats">
+  <div class="stat">
+   <strong>∞</strong>
+   <small>POSSIBILITIES</small>
+  </div>
+  <div class="stat">
+   <strong>01</strong>
+   <small>PLATFORM</small>
+  </div>
+  <div class="stat">
+   <strong>100%</strong>
+   <small>GAMING</small>
+  </div>
+  <div class="stat">
+   <strong>∞</strong>
+   <small>EXCITEMENT</small>
+  </div>
+ </div>
+
+ <div class="scroll">
+ SCROLL TO EXPLORE
+ <span>⌄</span>
+ </div>
+</main>
+
+<footer>
+ © 2026 KGS MOD. All Rights Reserved.
+</footer>
+
+<script>
+function searchMods(){
+ const q=document.getElementById("searchInput").value.trim();
+ if(!q){
+  alert("Please enter something to search!");
+ }else{
+  alert("KGS Mod search is coming soon!");
+ }
+}
+</script>
+
+</body>
+</html>
